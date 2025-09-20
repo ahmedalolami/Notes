@@ -18,9 +18,8 @@
 ---
 
 ## 🖥️ تجربة المشروع
-➡️ [جرّب المشروع أونلاين](https://username.github.io/repo-name/)  
+➡️ [جرّب المشروع أونلاين](https://github.com/ahmedalolami/Notes.git)  
 
-*(استبدل الرابط بعد تفعيل GitHub Pages)*  
 
 ---
 
@@ -28,7 +27,7 @@
 الملفات الأساسية:  
 - `index.html` → الصفحة الرئيسية.  
 - `style.css` → التنسيقات.  
-- `script.js` → المنطق والوظائف.  
+- `app.js` → المنطق والوظائف.  
 
 ---
 
