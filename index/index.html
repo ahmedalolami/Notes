@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title> My Note App </title>
+    <link rel="stylesheet" href="../style/style.css">
+   <link rel="icon" type=" image/png" href="../img/notes.ico">
+</head>
+
+<body>
+    <header>
+        <h1>My Notes </h1>
+        <button id="toggle-dark"> 🌙 </button>
+    </header>
+    <main>
+        <!--لاضافة الملاحظات form -->
+        <form id="note-form">
+            <input type="text" id="not-title" placeholder="Note title" required>
+            <textarea id="note-text" placeholder="write your note..."></textarea>
+            <button type="submit"> Add Note</button>
+        </form>
+        <!-- مكان عرض الملاحظات -->
+        <section>
+            <input type="text" id="search" placeholder="search notes...">
+            <div id="not-container"> </div>
+        </section>
+        <section id="notE-container">
+            <!-- الملاحظات سوف تظهر هنا -->
+        </section>
+
+    </main>
+
+    <footer>
+        made by Ahmed Alolamy 2025
+
+    </footer>
+    <script src="../app/app.js">  </script>
+</body>
+
+
+
+
+
+</html>

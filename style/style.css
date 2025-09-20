@@ -1,0 +1,237 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+@media(max-width: 600px) {
+    #notes-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #ece6e6;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* العنوان */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+    color: #444;
+}
+
+/* الفورم */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+    margin: 0 auto 20px;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+form button {
+    padding: 10px;
+    background: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 3);
+}
+
+form button:hover,
+.note button:hover{
+
+
+transform: translateY(-2px);
+box-shadow: 0 6px rgba(0, 0, 0, 4);
+    background: #45a049;
+}
+
+/* مكان عرض الملاحظات */
+#notes-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+
+}
+
+/*انميشن عند ظهور الملاحظة */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+
+    }
+    to{
+        opacity: 0;
+        transform: translateY(0);
+
+    }
+}
+
+/* الملاحظات */
+.note {
+    background: rgb(86, 83, 87);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin: 10px;
+    animation: fadeIn 0.3s ease;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.note h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #ebe8e8;
+}
+
+.note p {
+    font-size: 0.95rem;
+    line-height: 1.4;
+}
+
+/* الأزرار داخل الملاحظة */
+.note .actions {
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.note button {
+    width: 60px;
+    height: 45px;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+    margin: 2px;
+    border-radius: 30%;
+    box-shadow: 0 4px rgba(0, 0, 0, 3);
+
+}
+
+.note .edit {
+    background: #2196F3;
+    color: white;
+    margin-left: auto;
+}
+
+.note .edit:hover {
+    background: #1976D2;
+}
+
+
+.note .delete {
+
+
+    background: #f44336;
+    color: white;
+
+    transform: translateY(0);
+}
+
+.note .delete:hover {
+    background: #d32f2f;
+}
+
+#search {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+}
+
+#toggle-dark {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 500px;
+    transition: transform 0.3s ease;
+
+}
+
+#toggle-dark:hover {
+    transform: scale(1.2);
+}
+
+
+/* Dark Mode */
+body.dark-mode {
+    background: #121212;
+    color: #ece6e6;
+}
+
+body.dark-mode form input,
+body.dark-mode form textarea,
+body.dark-mode #search {
+    background: #1e1e1e;
+    color: #ece6e6;
+    border: 1px solid #555;
+}
+
+body.dark-mode .note {
+    background: #2c2c2c;
+}
+
+body.dark-mode form button {
+    background: #bb86fc;
+    color: #121212;
+}
+
+body.dark-mode form button:hover {
+    background: #9c6efc;
+}
+
+body.dark-mode .note .edit {
+    background: #03dac6;
+    color: #121212;
+}
+
+body.dark-mode .note .edit:hover {
+    background: #00c4b3;
+}
+
+body.dark-mode .note .delete {
+    background: #cf6679;
+    color: #121212;
+}
+
+body.dark-mode .note .delete:hover {
+    background: #b23b52;
+}
+
+footer {
+    text-align: center;
+    margin-top: 500px;
+}
